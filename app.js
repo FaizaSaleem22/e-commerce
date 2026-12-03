@@ -22,14 +22,44 @@ var allProducts = {
                 },
             },
             loreal:{
-                cream:{},
-                sunscreen:{},
-                serum:{},
+                cream:{
+                    name:"Revitalift Classic",
+                    description:"LOreal Paris ® Revitalift Day Cream is enriched with Advanced Pro-Retinol, a powerful anti-wrinkle ingredient, known to stimulate skin cell renewal for a deep anti-ageing action.",
+                    src:"https://cozmetica.pk/cdn/shop/files/RevitaliftNightWebp.webp?v=1752734514",
+                    price:2000
+                },
+                sunscreen:{
+                    name:"Daily Invisible Fluid",
+                    description:"L'Oréal Paris Men Expert Daily Invisible Fluid SPF50+ 50ml is an ultra-light sunscreen that hydrates, protects, and refreshes the skin while preventing signs of fatigue.",
+                    src:"https://www.caretobeauty.com/cdn-cgi/image/width=1600,height=1600,f=auto/media/catalog/product//l/-/l-oreal-paris-men-expert-daily-invisible-fluid-spf50-50ml.jpg",
+                    price:3000
+                },
+                serum:{
+                    name:"Revitalift Hyaluronic Acid Serum",
+                    description:"The L'Oréal Paris Hyaluronic Acid (HA) 1.5% hyaluron serum: Our highest concentration* of Hyaluronic Acid serum.",
+                    src:"https://beautypouch.pk/cdn/shop/files/loreal-paris-revitalift-1-5-percent-hyaluronic-acid-serum.png?v=1794996044",
+                    price:2000
+                },
             },
             "saeed ghani":{
-                cream:{},
-                sunscreen:{},
-                serum:{},
+                cream:{
+                    name:"Oil-Free Moisturizing Cream",
+                    description:"Moisturize every day with our fast-absorbing yet lightweight, non-greasy & nourishing Daily Moisturizing Cream for Face, Body & Hands.",
+                    src:"https://saeedghani.pk/cdn/shop/files/0053_Face_creams_copy_3_1024x1024.jpg?v=1791973994",
+                    price:800
+                },
+                sunscreen:{
+                    name:"Daily Defense Invisible Sunscreen",
+                    description:"Meet your ultimate everyday sun protection in a feather-light serum texture. The Daily Defense Sunscreen Super Serum SPF 60 is designed for high UV defense",
+                    src:"https://saeedghani.pk/cdn/shop/files/0023_Sunscreen_60_60ml_1024x1024.jpg?v=1791973993",
+                    price:1000
+                },
+                serum:{
+                    name:"Pimple Clear Super Serum",
+                    description:"Unveil the power of clear skin with our anti-acne and pimple clear Tea Tree and Neem Super Serum, boosted with Niacinamide.",
+                    src:"https://saeedghani.pk/cdn/shop/files/0006_Tea_Tree_1024x1024.jpg?v=1791973993",
+                    price:1500
+                },
             },
         },
         hairCare:{
@@ -225,3 +255,4 @@ var allProducts = {
         },
     },
 }
+
