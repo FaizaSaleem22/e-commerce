@@ -760,3 +760,39 @@ for (products in allProducts) {
 
 var productMenu = document.getElementById("productMenu")
 var categoryMenu = document.getElementById("categoryMenu")
+productMenu.innerHTML = ` <option selected disabled hidden>Select Product</option>
+`
+for(products in allProducts){
+    productMenu.innerHTML += `
+    <option value="${products}">${products}</option>
+    `
+}
+function productChange(){
+    productContainer.innerHTML=""
+    categoryMenu.innerHTML=`
+    <option selected disabled hidden>Select Category</option>
+    `
+    for(var categories in allProducts[productMenu.value]){
+        categoryMenu.innerHTML +=`
+        <option value="${categories}">${categories}</option>
+        `
+        for (brands in allProducts[productMenu.value][categories]) {
+            for (items in allProducts[productMenu.value][categories][brands]) {
+                var card = allProducts[productMenu.value][categories][brands][items]
+                productContainer.innerHTML += `
+                <div class="col">
+                <div class="card h-100" style="width: 18rem;">
+                 <img src="${card.src}" class="card-img-top" alt="..." height="300" width="100">
+                 <div class="card-body">
+                   <h5 class="card-title">${card.name}</h5>
+                   <p class="card-text">${card.description}</p>
+                   <p class="card-text"><small class="text-body-secondary">Price: Rs. ${card.price}/-</small></p>
+                   <a href="#" class="btn btn-primary">Add to cart</a>
+                </div>
+                </div>
+                </div>`
+            }
+        }
+    }
+
+}
