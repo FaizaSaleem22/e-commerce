@@ -8,12 +8,14 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <nav class="navbar bg-body-tertiary">
+    <nav class="navbar ">
         <div class="container-fluid">
-          <a class="navbar-brand">E-Commerce</a>
+          <a class="navbar-brand fw-medium fs-1">E-Commerce</a>
           <form class="d-flex" role="search">
+            <select name="product" id="productMenu" onchange="productChange()" class="btn btn-outline-success me-2 search"></select>
+            <select name="category" id="categoryMenu" onchange="categoryChange()" class="btn btn-outline-success me-2 search"> </select>
             <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
-            <button class="btn btn-outline-success" type="submit">Search</button>
+            <button class="btn btn-outline-success search" type="submit">Search</button>
           </form>
         </div>
       </nav>
@@ -42,7 +44,7 @@
         </button>
       </div>
     <div class="container">
-        <div id="productContainer" class="row row-cols-1 row-cols-md-3 pt-3 g-3" >
+        <div id="productContainer" class="row row-cols-1 row-cols-md-3 pt-5 g-5" >
 
         </div>
     </div>
