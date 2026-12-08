@@ -838,7 +838,7 @@ function categoryChange(){
         }
     }
 
-function brandChange(brand){
+function brandChange(brands){
     productContainer.innerHTML=""
     for (items in allProducts[productMenu.value][categoryMenu.value][brands]){
         var card = allProducts[productMenu.value][categoryMenu.value][brands][items]
