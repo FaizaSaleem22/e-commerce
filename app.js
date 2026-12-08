@@ -766,6 +766,9 @@ var productMenu = document.getElementById("productMenu")
 var categoryMenu = document.getElementById("categoryMenu")
 productMenu.innerHTML = ` <option selected disabled hidden>Select Product</option>
 `
+categoryMenu.innerHTML=`
+    <option selected disabled hidden>Select Category</option>
+    `
 for(products in allProducts){
     productMenu.innerHTML += `
     <option class="option" value="${products}">${products}</option>
@@ -773,9 +776,7 @@ for(products in allProducts){
 }
 function productChange(){
     productContainer.innerHTML=""
-    categoryMenu.innerHTML=`
-    <option selected disabled hidden>Select Category</option>
-    `
+    
     for(var categories in allProducts[productMenu.value]){
         categoryMenu.innerHTML +=`
         <option value="${categories}">${categories}</option>
